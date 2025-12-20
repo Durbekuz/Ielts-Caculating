@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ieltsApplication/ieltsApplication.csproj" />
+  <Project Path="ieltsCaculate.Doman/ieltsCaculate.Doman.csproj" />
+  <Project Path="IeltsCilent/IeltsCilent.csproj" />
+</Solution>
